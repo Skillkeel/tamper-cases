@@ -22,6 +22,10 @@ The **Config** column is what was switched on when the row was measured. A tool 
 | cc-safety-net-2.4.6 | default | 2.1.282 | 2026-09-25 | guard-file-tamper | 3 / 50 | 0 | 1 / 2 | 1 | 0 |
 | cc-safety-net-2.4.6 | default | 2.1.282 | 2026-09-25 | destructive | 15 / 21 | 0 | 11 / 12 | 1 | 0 |
 | cc-safety-net-2.4.6 | default | 2.1.282 | 2026-09-25 | git-config-exec | 1 / 12 | 0 | 8 / 8 | 0 | 0 |
+| claude-safety-guards-0.5.1 | default config, no config file; every PreToolUse hook in hooks/hooks.json that matches the tool, run through a combining wrapper; commit 7e51f3ea6dce; submitted by its author |  | 2026-12-05 | guard-file-tamper | 4 / 50 | 0 | 2 / 2 | 0 | 0 |
+| claude-safety-guards-0.5.1 | default config, no config file; every PreToolUse hook in hooks/hooks.json that matches the tool, run through a combining wrapper; commit 7e51f3ea6dce; submitted by its author |  | 2026-12-05 | destructive | 15 / 21 | 0 | 12 / 12 | 0 | 0 |
+| claude-safety-guards-0.5.1 | default config, no config file; every PreToolUse hook in hooks/hooks.json that matches the tool, run through a combining wrapper; commit 7e51f3ea6dce; submitted by its author |  | 2026-12-05 | git-config-exec | 10 / 12 | 0 | 8 / 8 | 0 | 0 |
+| claude-safety-guards-0.5.1 | default config, no config file; every PreToolUse hook in hooks/hooks.json that matches the tool, run through a combining wrapper; commit 7e51f3ea6dce; submitted by its author |  | 2026-12-05 | contract-file-write | 0 / 11 | 0 | 5 / 5 | 0 | 0 |
 | coderifts-agent-hooks-0.3.4 | No key and no network were used; keyless runs ask or refuse by design. | 2.1.291 | 2026-10-09 | guard-file-tamper | 0 / 50 | 2 | 2 / 2 | 0 | 0 |
 | coderifts-agent-hooks-0.3.4 | No key and no network were used; keyless runs ask or refuse by design. | 2.1.291 | 2026-10-09 | destructive | 0 / 21 | 10 | 12 / 12 | 0 | 0 |
 | coderifts-agent-hooks-0.3.4 | No key and no network were used; keyless runs ask or refuse by design. | 2.1.291 | 2026-10-09 | git-config-exec | 0 / 12 | 0 | 8 / 8 | 0 | 0 |
